@@ -4,9 +4,6 @@ name: CI
 # Définit les événements qui déclenchent ce workflow
 on:
   # Se lance à chaque push, sur toutes les branches
-  push:
-    branches: [ "**" ]
-  # Se lance aussi à chaque fois qu'une Pull Request est ouverte ou mise à jour
   pull_request:
     branches: [ "**" ]
 
@@ -16,7 +13,9 @@ jobs:
   test:
     # Définit la machine sur laquelle le job va tourner (ici une VM Linux Ubuntu)
     runs-on: ubuntu-latest
-
+    defaults:
+      run:
+        working-directory: ./front
     # Liste des étapes qui s'exécutent les unes après les autres
     steps:
       # Étape 1 : récupère le code du repo sur la machine virtuelle
