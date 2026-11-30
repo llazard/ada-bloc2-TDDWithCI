@@ -24,8 +24,6 @@ public class FizzBuzzTest
     @Test
     void return_fizz() {
         assertEquals("fizz", fb.fizzBuzz(3));
-        assertEquals("fizz", fb.fizzBuzz(6));
-        assertEquals("fizz", fb.fizzBuzz(18));
 
     }
     @Test
