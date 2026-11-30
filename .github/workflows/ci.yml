@@ -3,9 +3,6 @@ name: CI
 
 # Définit les événements qui déclenchent ce workflow
 on:
-  # Se lance à chaque push, sur toutes les branches
-  push:
-    branches: [ "**" ]
   # Se lance aussi à chaque fois qu'une Pull Request est ouverte ou mise à jour
   pull_request:
     branches: [ "**" ]
